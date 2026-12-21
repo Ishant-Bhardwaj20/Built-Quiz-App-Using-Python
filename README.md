@@ -1,24 +1,27 @@
-# Python Quiz App :- 
-This is a simple command-line Quiz Application built using Python. The application presents users with multiple-choice questions and allows them to select an answer for each question.
+# Python Quiz App
 
-The quiz contains questions from different general knowledge topics, with four options provided for every question. The program checks the user's answer, displays whether it is correct, and keeps track of the score throughout the quiz. At the end, the user's final score is displayed based on the total number of correct answers.
+A simple command-line quiz application built using Python that allows users to test their general knowledge through multiple-choice questions.
 
-## Features :-
-* Multiple-choice quiz questions
-* Four answer options for each question
-* Instant feedback for correct answers
-* Score tracking throughout the quiz
-* Final score displayed at the end
-* Simple and beginner-friendly command-line interface
+The application presents a series of questions, each with four answer options. Users can select their answers, receive instant feedback, and track their scores as they progress through the quiz. Once all questions have been answered, the application displays the final score based on the number of correct responses.
 
-## Concepts Used :-
-* Python functions
-* Lists and dictionaries
-* Loops
-* Conditional statements
-* User input handling
-* String methods
+## Features
 
-**This project was created to practice basic Python programming concepts and understand how to work with lists, dictionaries, loops, functions, and user input while building a simple interactive application.**
+- Multiple-choice questions covering general knowledge topics.
+- Four answer options for each question.
+- Instant feedback on submitted answers.
+- Automatic score tracking throughout the quiz.
+- Final score displayed at the end.
+- Simple and easy-to-use command-line interface.
 
+## Concepts & Technologies Used
 
+- **Programming Language:** Python
+- Python functions
+- Lists and dictionaries
+- Loops and conditional statements
+- User input handling
+- String methods
+
+## Project Objective
+
+This project was developed to strengthen my understanding of core Python concepts through practical implementation. It helped me gain hands-on experience with data structures, control flow, functions, and user input while building a simple interactive application.
